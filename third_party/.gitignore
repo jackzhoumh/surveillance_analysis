@@ -1,0 +1,26 @@
+# 各三方库目录仅跟踪来源清单、构建配置与许可证，忽略下载归档与展开源码
+/*/src/
+/*/source-tmp/
+/*/distfiles/
+/*/build/
+/*/out/
+
+# 本地下载、展开与校验产生的临时或归档产物
+*.tar.gz
+*.tar.xz
+*.tgz
+*.zip
+*.original
+*.download
+*.part
+.tmp-*/
+__pycache__/
+*.py[cod]
+
+# 保护依赖来源清单与许可声明
+!source.json
+!build.json
+!native.json
+!LICENSE
+!LICENSE*
+!README.md

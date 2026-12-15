@@ -1,0 +1,7 @@
+{
+  "name": "@rolldown/binding-wasm32-wasi",
+  "version": "1.4.0",
+  "license": "MIT",
+  "url": "https://registry.npmjs.org/@rolldown/binding-wasm32-wasi/-/binding-wasm32-wasi-1.4.0.tgz",
+  "integrity": "sha512-Bi7qc/VJz4duyeXTJ1nI0HO/D+maonNcInrCFx3llXWWVJvZWRWpWUPNnGcdmf9X+cZtX0vJaFWC7dVUKFGpvw=="
+}

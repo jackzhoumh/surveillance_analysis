@@ -1,0 +1,24 @@
+{
+  "recipe": "python3 build/jitter.py",
+  "inputs": {
+    "build/jitter.py": "d78d615b7832ee0c2e1550a34e8af21c4858255b5bbdd4075895f948a36d8f32",
+    "buildtools/emscripten.json": "0cbc26c46f973abbcb6f21399e5da0a484905781a1df6fad34b82ba15fe04377",
+    "components/analysis/motion/jitter-core/events.wgsl": "fa1fae53dc8bfde22154272dd21132ef7388de3308a01bfc7be754bea528879f",
+    "components/analysis/motion/jitter-core/fft-gpu.wgsl": "f5779ae9173f9ce660855480639867c28fddde5db943ef972c0f783cbe527c08",
+    "components/analysis/motion/jitter-core/fixed.wgsl": "1829d6524ef2d5284e1e3c1ce0f87d08ade754297db7c2849917419ed3ad74c3",
+    "components/analysis/motion/jitter-core/flow-parallel.wgsl": "9ed1e22b1c9ce379cc31389b1b076e3d31683eafbe11dcc28f5085024eed1f02",
+    "components/analysis/motion/jitter-core/flow.wgsl": "5bbf3f4758f36c32108a56614d775155d8af9499a48b845bf79d0b3f5b794875",
+    "components/analysis/motion/jitter-core/layout.json": "6f9d9ffb44c9843173a79647a71e781c44e9ca346603e8ada01e429277fdb819",
+    "components/analysis/motion/jitter-core/light-tiles.wgsl": "cf1d241028e092945b2dd06d4d9046575beec45df42c4cff83755ab383cef500",
+    "components/analysis/motion/jitter-core/measure.wgsl": "30bc3077bbec6b324dc80bced33fffbf00e726f8651d77a76bd2ce38261606d6",
+    "components/analysis/motion/jitter-core/native.cpp": "9f0b2ae4d5f3a4e317c0e1867b516ed4c18a296003c357035e0543663ab330eb",
+    "components/analysis/motion/jitter-core/phase.wgsl": "f7e8734099c7ef151d3a5d564e1fa7e465f24165cc7ddaae9cf78629f426f4c0",
+    "components/analysis/motion/jitter-core/spatial.wgsl": "4133decd4e1e44de28f2f885d1739e1d1517812d771ffccf7c4134349ab39aba",
+    "third_party/kissfft/_kiss_fft_guts.h": "dd1731891d0fff0e297198847de39216c5c8b9677ea4fe53160d1f6c74218d40",
+    "third_party/kissfft/kiss_fft.c": "3e8af99313c7e94f952ac12db46d3d5c5dd4a9bf93e0c32d43efa5fe39724051",
+    "third_party/kissfft/kiss_fft.h": "9d6c7ddf520932c0aad669c86c064a24e571e594681be9f1491c14c9c9c75693",
+    "third_party/kissfft/kiss_fft_log.h": "f954cb6890ec999f7fbc80cdd1c8c0194bbaeb0f1c27e11bd23450f53871cf8c"
+  },
+  "bytes": 54109,
+  "sha256": "66070b93509dfda5fb109727f531c005b820e00bc06c29f56d1892e4e557c9d5"
+}

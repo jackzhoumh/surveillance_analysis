@@ -1,0 +1,2 @@
+# Inference debug tensors
+*.tensor-dump.bin

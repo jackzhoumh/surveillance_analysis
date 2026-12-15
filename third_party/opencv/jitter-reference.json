@@ -1,0 +1,30 @@
+{
+  "version": "5.1.0",
+  "license": "Apache-2.0",
+  "sources": {
+    "phasecorr": {
+      "url": "https://raw.githubusercontent.com/opencv/opencv/5.1.0/modules/imgproc/src/phasecorr.cpp",
+      "sha256": "939c0f909301cee33c8ad91ecd1ca8eaa701e9e4afc98bd80d8c3b6ecd6e2e6e"
+    },
+    "corners": {
+      "url": "https://raw.githubusercontent.com/opencv/opencv/5.1.0/modules/imgproc/src/corner.cpp",
+      "sha256": "0cc460e1300c2d220389739bd6f1e8ed5e9ec8ffa0d861c993bb15f1d41414ab"
+    },
+    "lk": {
+      "url": "https://raw.githubusercontent.com/opencv/opencv/5.1.0/modules/video/src/lkpyramid.cpp",
+      "sha256": "2bc707ec2c8febec864b2fc82c933f593fee4386757f16de1bf0576b74202d84"
+    },
+    "rgb_luma_coefficients": {
+      "url": "https://raw.githubusercontent.com/opencv/opencv/5.1.0/modules/imgproc/src/color.simd_helpers.hpp",
+      "sha256": "ab94d518724e84db0dfb5bee49164cc04195a46c87798f3891d797639ecd5e04"
+    },
+    "rgb_chroma_coefficients": {
+      "url": "https://raw.githubusercontent.com/opencv/opencv/5.1.0/modules/imgproc/src/color_yuv.simd.hpp",
+      "sha256": "0cfe9bd940b5633d2875b659815d5b32fd1d26e0209e5074221331d5e28b2334"
+    },
+    "bke": {
+      "url": "https://raw.githubusercontent.com/opencv/opencv_contrib/5.1.0/modules/cudaimgproc/src/cuda/connectedcomponents.cu",
+      "sha256": "333a9a8c48d927789f7f18cebf0e27796c1688119944f31557ba8f518c7fc553"
+    }
+  }
+}

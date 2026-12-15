@@ -1,0 +1,12 @@
+# Keep published bytes and binary build inputs intact on every checkout.
+* text=auto eol=lf
+/index.html -text -diff
+third_party/** -text
+media/decoders/native/** -text
+public/runtime/ort/** -text
+*.wasm -text
+*.onnx -text
+*.mp4 -text
+*.gz -text
+*.tgz -text
+*.data -text

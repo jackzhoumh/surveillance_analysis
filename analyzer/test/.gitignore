@@ -1,0 +1,4 @@
+# Browser verification traces
+*.trace.zip
+*.screen.png
+!/browser/timeline.html

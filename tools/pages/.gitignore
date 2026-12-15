@@ -1,0 +1,6 @@
+# Pages 打包与预演临时目录
+.rehearsal-*/
+*.staging.html
+*.tmp
+__pycache__/
+*.py[cod]

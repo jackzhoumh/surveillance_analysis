@@ -1,0 +1,12 @@
+# 临时生成的测试夹具与私录切片
+*.tmp.*
+*.generated.*
+reference_excerpt.mp4
+
+# 保护受控开源测试夹具与生成脚本
+!/box.onnx
+!/external.onnx
+!/boxes.data
+!/motion_20010203175531.mp4
+!/generate.py
+!/fixture-data.md

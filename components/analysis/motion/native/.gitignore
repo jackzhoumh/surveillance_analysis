@@ -1,0 +1,6 @@
+# OpenCV WASM 本地编译中间对象与调试映射
+*.o
+*.bc
+*.debug.wasm
+*.wasm.map
+*.tmp

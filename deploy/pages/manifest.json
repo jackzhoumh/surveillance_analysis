@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "sourceSha256": "963e790dfe8366afa2fbf6eacc470dd2c179751c84bcee289e5fabcf535299cd",
+  "checks": [
+    "full",
+    "feishu",
+    "kdocs"
+  ],
+  "bytes": 22582230,
+  "htmlSha256": "8f44fb243603c50f4c27fbbacabe95c94c9242472840314253376657a4bcf61f",
+  "htmlSha512": "ff634d13384cd9172b461dc5d04df454554e5a7d267f6410af9128da2e107d23c7ad6dbf4ed7318decbe881af1676f33289f6cbf72a7efb52ec57b9567f2ba0e"
+}

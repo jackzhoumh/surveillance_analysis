@@ -1,0 +1,7 @@
+{
+  "name": "@vercel/oidc",
+  "version": "5.0.2",
+  "license": "Apache-2.0",
+  "url": "https://registry.npmjs.org/@vercel/oidc/-/oidc-5.0.2.tgz",
+  "integrity": "sha512-ZCwJ923DzaGq+j5B0LB1cTacQ+kCp9q6QbHkEeRvaDmrYKSBHouzHTEzwjEajpfB/+hw9qKSAD4cQUBTBzSbaw=="
+}

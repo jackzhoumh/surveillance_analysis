@@ -1,0 +1,3 @@
+# Decoder debug frames and compile intermediates
+*.decoded.yuv
+*.o

@@ -1,0 +1,5 @@
+# Private keys and temporary encrypted release experiments
+*.key
+*.secret
+*.passwd
+*.payload.tmp

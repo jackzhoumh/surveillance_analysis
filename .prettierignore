@@ -1,0 +1,11 @@
+node_modules/
+out/
+dist/
+third_party/
+public/runtime/
+media/decoders/native/
+components/analysis/detection/models/*.onnx
+
+/index.html
+# The release template uses the browser's canonical DOM serialization.
+/build/shell.html

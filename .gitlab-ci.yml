@@ -1,0 +1,30 @@
+deploy-pages:
+  stage: deploy
+  image: ubuntu:24.04@sha256:168a88cc61bdd95c8f871e3903d4e0a525e340c2b28a70dadd6d1503ecc7c391
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH && ($CI_PIPELINE_SOURCE == "push" || $CI_PIPELINE_SOURCE == "web")'
+  resource_group: gitlab-pages
+  environment:
+    name: gitlab-pages
+    url: $CI_PAGES_URL
+  before_script:
+    - apt-get update -qq
+    - apt-get install -y --no-install-recommends ca-certificates curl git python3 xz-utils
+    - |
+      version=$(cat .node-version)
+      mkdir -p out/pages-node
+      curl --fail --location --retry 3 --output out/pages-node.tar.xz "https://nodejs.org/dist/v$version/node-v$version-linux-x64.tar.xz"
+      echo '9749e988f437343b7fa832c69ded82a312e41a03116d766797ac14f6f9eee578  out/pages-node.tar.xz' | sha256sum --check
+      tar -xJf out/pages-node.tar.xz --strip-components=1 -C out/pages-node
+      export PATH="$CI_PROJECT_DIR/out/pages-node/bin:$PATH"
+  script:
+    - node tools/pages/release.mjs prepare
+    - |
+      tip=$(git ls-remote --exit-code --symref origin HEAD)
+      if ! printf '%s\n' "$tip" | grep -Fqx "$(printf 'ref: refs/heads/%s\tHEAD' "$CI_COMMIT_BRANCH")" ||
+         ! printf '%s\n' "$tip" | grep -Fqx "$(printf '%s\tHEAD' "$CI_COMMIT_SHA")"; then
+        echo 'The default branch moved. Skipping this outdated deployment.' >&2
+        exit 1
+      fi
+  pages:
+    publish: out/pages

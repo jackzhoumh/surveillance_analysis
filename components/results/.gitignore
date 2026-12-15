@@ -1,0 +1,4 @@
+# Event list downloads
+events-*.csv
+events-*.json
+events-*.html

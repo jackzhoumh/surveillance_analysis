@@ -1,0 +1,5 @@
+# 本机未归档验收测量草稿与原始日志
+*.tmp.json
+*.local.json
+*.raw.json
+*.log

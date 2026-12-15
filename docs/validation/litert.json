@@ -1,0 +1,876 @@
+{
+  "runtime": "LiteRT.js 2.6.0",
+  "reference": "ORT Web 1.32.0 CPU/WASM",
+  "converter": "onnx2tf 2.6.9",
+  "threshold": 0.35,
+  "framesSeconds": [
+    0.6,
+    1.6,
+    2.3
+  ],
+  "models": [
+    {
+      "id": "nanodet-int8",
+      "precision": "int8",
+      "onnx": "8dd32b85f2d273e9047f1d6b59e0b2fd008b1076338107bb547ac28942cdf90b",
+      "recipe": 4,
+      "tflite": "c9d4f1c19e4dad390af93d61abc00547d3035d645c81052df6238bdcd18a2597",
+      "bytes": 1268832,
+      "status": "ort",
+      "reason": "LiteRT graph requires CPU operators",
+      "otherAttempts": [
+        {
+          "recipe": 2,
+          "tflite": "353f1ed59cefe8101b8b3f009e0485f0636ef2d50379f988cb3c98b24aacbcc4",
+          "bytes": 1268832,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        }
+      ]
+    },
+    {
+      "id": "nanodet",
+      "precision": "fp32",
+      "onnx": "4b82da9944b88577175ee23a459dce2e26e6e4be573def65b1055dc2d9720186",
+      "recipe": 2,
+      "tflite": "2a0b3d6b6f82989e1ae2863659ab0d244d7529135a86216dae60be5ac931dcf9",
+      "bytes": 3833672,
+      "status": "litert",
+      "evidence": {
+        "counts": [
+          3,
+          3,
+          3
+        ],
+        "minIoU": 0.9999994404348421,
+        "maxConfidenceDelta": 6.556510925292969e-07,
+        "submissions": 30,
+        "firstMs": 568,
+        "inferenceMs": [
+          139,
+          22,
+          26
+        ],
+        "vendor": "nvidia",
+        "architecture": "blackwell"
+      }
+    },
+    {
+      "id": "yolox-s",
+      "precision": "fp32",
+      "onnx": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+      "recipe": 2,
+      "tflite": "fd3063f9df09be65216fe225ee4d4ed14040461b86d95bf31b67e0b37b72f80d",
+      "bytes": 35884976,
+      "status": "litert",
+      "evidence": {
+        "counts": [
+          2,
+          2,
+          2
+        ],
+        "minIoU": 0.9999994216625633,
+        "maxConfidenceDelta": 3.438433076041747e-07,
+        "submissions": 15,
+        "firstMs": 797,
+        "inferenceMs": [
+          36,
+          28,
+          22
+        ],
+        "vendor": "nvidia",
+        "architecture": "blackwell"
+      }
+    },
+    {
+      "id": "yolox-s-int8",
+      "precision": "int8",
+      "onnx": "01a3b0f400b30bc1e45230e991b2e499ab42622485a330021947333fbaf03935",
+      "recipe": 2,
+      "tflite": "13a26ed8b3abffea447d694ad2a4bfc857c3fc6811cdffbfefc04a3ace9f4997",
+      "bytes": 9355584,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10n",
+      "precision": "fp32",
+      "onnx": "a77dd863933f184a19e84361c64b788228a7c7dacc2c78939239a96ad3efca3b",
+      "recipe": 2,
+      "tflite": "d00360801a0b47879c96d4cb4efea05e51a812548208dbfeb944c76632bc2f0f",
+      "bytes": 9606244,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10n-int8",
+      "precision": "int8",
+      "onnx": "81c48fd65516dd8b58c9b4f3e8922e8b4b08b63b30dae9a57173552b1f7751fa",
+      "recipe": 2,
+      "tflite": "c19cb2d2b3f39b38677b364d65f11a1aaba03af4dc4f01959e35abb418634578",
+      "bytes": 10125584,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10s",
+      "precision": "fp32",
+      "onnx": "e2df1b4f5190e1ab4b7305181b2a80eb84ed7cc36d11aee0318781e91b0ad0b8",
+      "recipe": 2,
+      "tflite": "6242da0e273987ebec0cfdbaf2d8fa724584367b074ca3006365f00426cac443",
+      "bytes": 29407336,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10s-int8",
+      "precision": "int8",
+      "onnx": "dcfc647a2b1ed3210d1ea9c16a4a63dacd51e7d47225090199b776c89d76440e",
+      "recipe": 2,
+      "tflite": "06eebe32a66834b805636862eda39ec2e1ed78d8db665c267f8545dd32178dd9",
+      "bytes": 29981992,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10m",
+      "precision": "fp32",
+      "onnx": "89b526498a6d55f869a6ab52e3a2eb20ad45b3711c1f7de3dd9ca0b399dfd6d7",
+      "recipe": 2,
+      "tflite": "f3315e683d0bc3dcac5c28e32b931cb7c63d904848deb9f769f3d78ea02a4b06",
+      "bytes": 61878476,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10m-int8",
+      "precision": "int8",
+      "onnx": "fa8c2fde46ce602ec8e0e8136f02d00a3013bfa7bb313b58044e9b119340f3de",
+      "recipe": 2,
+      "tflite": "8da860b8d3a8d245f99f7632e9f925142b517325c11ef99139d5904f992a9582",
+      "bytes": 62692092,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10b",
+      "precision": "fp32",
+      "onnx": "f0923c542e2f88ed630a80ea88d37237466fbf48a909546045fa86c14019fcd4",
+      "recipe": 2,
+      "tflite": "22fcbc6e5fd616e47d2adcd1392b1152992bae3b046dbf6df7affd87a78c6051",
+      "bytes": 76710268,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10b-int8",
+      "precision": "int8",
+      "onnx": "e63d87f982b6b726d266f6e065b9582d1810ededa95f6eed6a500023838b5536",
+      "recipe": 2,
+      "tflite": "f2695fe4be2b4cc4bf904b055c8156fa00cc24b916ce7ada605a6468f99d4dfd",
+      "bytes": 77581388,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10l",
+      "precision": "fp32",
+      "onnx": "4f2d59ff53223dc6aa8839b9a3c3d59be235d1dfad42531ea3c80bf1e7eb7cb1",
+      "recipe": 2,
+      "tflite": "11616aa059777ef0ac291ca67e7966b6fe1946dfaa1779531cf231d404aec82f",
+      "bytes": 97958156,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10l-int8",
+      "precision": "int8",
+      "onnx": "12be8bed25c0b450e21237f16b7babcf4c36c436aef665e1bdbe7f455a01f7c3",
+      "recipe": 2,
+      "tflite": "7b11f3edc4b917abfb3ee076c87b0693bfb93c3108967465e99ac853f978a8b7",
+      "bytes": 99055256,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10x",
+      "precision": "fp32",
+      "onnx": "2d686810516382eb3dc7fac15ab42b5e3381e2f38799e51220e018b8daf1ef5a",
+      "recipe": 2,
+      "tflite": "24b5a620f6621a31f27b4a7e77fffb5845f3962f9e58d494046f53252a0fc28b",
+      "bytes": 118382196,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolov10x-int8",
+      "precision": "int8",
+      "onnx": "65f90dfc585e8144c8e32ecbedac9bfd8f5e1be753dba025882e73fe65f44edf",
+      "recipe": 2,
+      "tflite": "58f1175e0a855ef2e7c8409c46e4cc006447b1baa90db18b8fd098834f044d62",
+      "bytes": 119674984,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolo11n",
+      "precision": "fp32",
+      "onnx": "40e2f56bf626fab2d4851148f7516c6e36f852c8a42d77fd2439c4505d8f04e7",
+      "recipe": 4,
+      "tflite": "e163622a2da4269b17e40792a4325e869c9254f59dacb0aa1dd73dafc126d300",
+      "bytes": 10749052,
+      "status": "litert",
+      "evidence": {
+        "counts": [
+          2,
+          2,
+          2
+        ],
+        "minIoU": 0.999999169818764,
+        "maxConfidenceDelta": 2.980232238769531e-07,
+        "submissions": 15,
+        "firstMs": 733,
+        "inferenceMs": [
+          251,
+          21,
+          27
+        ],
+        "vendor": "nvidia",
+        "architecture": "blackwell"
+      },
+      "otherAttempts": [
+        {
+          "recipe": 2,
+          "tflite": "49f53e6acfae1c8db05ded4a70060787e00d22143a78a0f6b237f2db171bb61b",
+          "bytes": 10749052,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        }
+      ]
+    },
+    {
+      "id": "yolo11n-fp16",
+      "precision": "fp16",
+      "onnx": "9b04e8c5b4fa138bb7776cc471c92443b8474ae7410c45e07e67c40de8603c3a",
+      "recipe": 6,
+      "tflite": "f5f8781b9a57772e886e8c46673a102499780220c8a20952c8eb42e283d649a7",
+      "bytes": 5547304,
+      "status": "litert",
+      "evidence": {
+        "counts": [
+          2,
+          2,
+          2
+        ],
+        "minIoU": 0.9977617303019838,
+        "maxConfidenceDelta": 0.0004457235336303711,
+        "submissions": 15,
+        "firstMs": 765,
+        "inferenceMs": [
+          267,
+          18,
+          21
+        ],
+        "vendor": "nvidia",
+        "architecture": "blackwell"
+      },
+      "otherAttempts": [
+        {
+          "recipe": 2,
+          "tflite": "f2b8cf7988693f655e1e25e3440d9d6900238972458e77e26fc73ee2ea9961c1",
+          "bytes": 5503312,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        },
+        {
+          "recipe": 4,
+          "tflite": "34f34a9e9facf3d93e156f8a59ae31dada54bcf71df6e226b167926cc7d4d73b",
+          "bytes": 5418184,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        }
+      ]
+    },
+    {
+      "id": "yolo11s",
+      "precision": "fp32",
+      "onnx": "0dd27fa741bce2dbc0d26d0dbfb5ae7dcb851d3dbcd91298eba1cef9464d4f1b",
+      "recipe": 4,
+      "tflite": "4d0733f306b04d8ef9e9fe363aa5282e361387e4b43d9d95f6aecc1b7abee1fe",
+      "bytes": 38059100,
+      "status": "litert",
+      "evidence": {
+        "counts": [
+          2,
+          2,
+          2
+        ],
+        "minIoU": 0.9999994399883462,
+        "maxConfidenceDelta": 1.1920928955078125e-06,
+        "submissions": 15,
+        "firstMs": 1240,
+        "inferenceMs": [
+          697,
+          25,
+          20
+        ],
+        "vendor": "nvidia",
+        "architecture": "blackwell"
+      },
+      "otherAttempts": [
+        {
+          "recipe": 2,
+          "tflite": "6ca80adca1e9a3180171377cc9c4b81ebe26db8eeef4c7da1750581704832c6c",
+          "bytes": 38059100,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        }
+      ]
+    },
+    {
+      "id": "yolo11s-fp16",
+      "precision": "fp16",
+      "onnx": "a49fb3b95e09cf62e19bb258c5b06b3fcc908715c3ecdf8362870201b2cb2239",
+      "recipe": 6,
+      "tflite": "8174e6fe95689c0ea261602ef007bf89d7dd8a58e8c75eaa1a1edca8bc86cc7f",
+      "bytes": 19216648,
+      "status": "litert",
+      "evidence": {
+        "counts": [
+          2,
+          2,
+          2
+        ],
+        "minIoU": 0.9978958063952197,
+        "maxConfidenceDelta": 0.00046539306640625,
+        "submissions": 15,
+        "firstMs": 880,
+        "inferenceMs": [
+          330,
+          22,
+          19
+        ],
+        "vendor": "nvidia",
+        "architecture": "blackwell"
+      },
+      "otherAttempts": [
+        {
+          "recipe": 2,
+          "tflite": "549a7b263495963f5c79e6ad4f988ba8076cfc3dab11516d196b3ba24566f955",
+          "bytes": 19158336,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        },
+        {
+          "recipe": 4,
+          "tflite": "1e863652893ca9403d484c0950881fcc0de1fb579b8960a5de84b62c4478ebe9",
+          "bytes": 19073208,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        }
+      ]
+    },
+    {
+      "id": "yolo11m",
+      "precision": "fp32",
+      "onnx": "c290b7bb8e59579c8746218d98245c773a95af2e7b69a481c4acf89509f7dda7",
+      "recipe": 4,
+      "tflite": "ca7b53894ad1a35b34a183e8ab636f22f87446129248248fce9bf8743e26e4c2",
+      "bytes": 80670600,
+      "status": "litert",
+      "evidence": {
+        "counts": [
+          1,
+          1,
+          1
+        ],
+        "minIoU": 0.9999995584938396,
+        "maxConfidenceDelta": 1.0132789611816406e-06,
+        "submissions": 15,
+        "firstMs": 1344,
+        "inferenceMs": [
+          36,
+          29,
+          29
+        ],
+        "vendor": "nvidia",
+        "architecture": "blackwell"
+      },
+      "otherAttempts": [
+        {
+          "recipe": 2,
+          "tflite": "2f27b855d667242574822cb6593cba7b27228923a4a65208ddb6cc76968cd793",
+          "bytes": 80670600,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        }
+      ]
+    },
+    {
+      "id": "yolo11m-fp16",
+      "precision": "fp16",
+      "onnx": "ae8e177273aa54cfa38db2a2e7ef2177d820777fbdf44522d029c4b4d14fbd90",
+      "recipe": 6,
+      "tflite": "8b418b16e4b392796225c17b012ef4dbdef9194765622d11a54c06621ae4f1b9",
+      "bytes": 40552272,
+      "status": "litert",
+      "evidence": {
+        "counts": [
+          1,
+          1,
+          1
+        ],
+        "minIoU": 0.9997079245203898,
+        "maxConfidenceDelta": 0.0002465248107910156,
+        "submissions": 15,
+        "firstMs": 1063,
+        "inferenceMs": [
+          36,
+          31,
+          30
+        ],
+        "vendor": "nvidia",
+        "architecture": "blackwell"
+      },
+      "otherAttempts": [
+        {
+          "recipe": 2,
+          "tflite": "72c80e0f794a085a9dae0d496eb5037546e173f7bc34bacc09dfe7778e04b449",
+          "bytes": 40497652,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        },
+        {
+          "recipe": 4,
+          "tflite": "0994b87a8168d22c6355d0ac6e5be2642bdcc1875a21c1ec0699c592bc611180",
+          "bytes": 40389344,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        }
+      ]
+    },
+    {
+      "id": "yolo12n",
+      "precision": "fp32",
+      "onnx": "af2c9c3953e617d5d0b488fcc141c3ddfb5521352b0f21b7cbb316306be4340c",
+      "recipe": 4,
+      "tflite": "b7a2feb6862af317a0473d03484c79b5711add96bf5502780b153f10487fdee1",
+      "bytes": 10663132,
+      "status": "litert",
+      "evidence": {
+        "counts": [
+          2,
+          2,
+          2
+        ],
+        "minIoU": 0.9999993763657103,
+        "maxConfidenceDelta": 4.76837158203125e-07,
+        "submissions": 18,
+        "firstMs": 1343,
+        "inferenceMs": [
+          846,
+          20,
+          18
+        ],
+        "vendor": "nvidia",
+        "architecture": "blackwell"
+      },
+      "otherAttempts": [
+        {
+          "recipe": 2,
+          "tflite": "26aa68cf1de7da1a2066f76af51f09085a7f80d6406faae43a3d3440d1c4dc29",
+          "bytes": 10663132,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        }
+      ]
+    },
+    {
+      "id": "yolo12n-fp16",
+      "precision": "fp16",
+      "onnx": "3bc75c051b3aac5c80796c4ae651aba8fa49a0fecf0e11cdad38a0bd676f2209",
+      "recipe": 6,
+      "tflite": "d06bab6bb5d90a37bbce6212bf7eb501d9a0feccaf0d1dc8aaf4fd0cfe84f3bd",
+      "bytes": 5528756,
+      "status": "litert",
+      "evidence": {
+        "counts": [
+          2,
+          2,
+          2
+        ],
+        "minIoU": 0.9963321021292766,
+        "maxConfidenceDelta": 0.0002409219741821289,
+        "submissions": 18,
+        "firstMs": 830,
+        "inferenceMs": [
+          336,
+          20,
+          19
+        ],
+        "vendor": "nvidia",
+        "architecture": "blackwell"
+      },
+      "otherAttempts": [
+        {
+          "recipe": 2,
+          "tflite": "2ea5d57b730f7a4a43e6bb2e796473b2207d133a66d48d5edbdd59fe51b2fcb5",
+          "bytes": 5522404,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        },
+        {
+          "recipe": 4,
+          "tflite": "1be6a61f4cab955e5be28169fc6ea8070d26320b6769a4ce8c2bf2b66a050551",
+          "bytes": 5405172,
+          "status": "ort",
+          "reason": "Failed to modify graph with delegate"
+        }
+      ]
+    },
+    {
+      "id": "yolo26n",
+      "precision": "fp32",
+      "onnx": "cda08d9440217e243e075ee839f40383c59b3f973e493f9f6c7452922a69436e",
+      "recipe": 2,
+      "tflite": "12925a3826c5611509465927770d00d063a757a0dc9251828f337181d0aea393",
+      "bytes": 10046804,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolo26n-fp16",
+      "precision": "fp16",
+      "onnx": "3d4ed4f51a2a9ed64b9a8703c84441e5151ac8dd8b3a48eeecd3e4362bda8e77",
+      "recipe": 2,
+      "tflite": "170b5fab9590147ca1b560e93e455410ccd00b7b85a34f3c15c7d948dbc2ea57",
+      "bytes": 5283164,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolo26s",
+      "precision": "fp32",
+      "onnx": "c72bc5ad4e7f7c87666a051d0f01fc02d084688c1ca78e825031827a0590efb1",
+      "recipe": 2,
+      "tflite": "5bb8d95220c513d3b768e390fdcef03a4bcdc3748a0bf5eb63fb81c4c0f41dc5",
+      "bytes": 38395636,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolo26s-fp16",
+      "precision": "fp16",
+      "onnx": "cd0f78d2b82d86782e785cb6dba60e5d5efe7bcfad3950dbb2f0c8ba209ff57d",
+      "recipe": 2,
+      "tflite": "2bf836edf80b1d0c4fac5da9a7813b32498b903b2c02944d05c9de5df100441a",
+      "bytes": 19457580,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolo26m",
+      "precision": "fp32",
+      "onnx": "7cd89faaa164887c3c33ee0fe5d63723bf262f75dd90088c4cb3be5a310aabff",
+      "recipe": 2,
+      "tflite": "b08a6acf370648f5db8b37e40467466c8900695799c911398502ddce87f53d27",
+      "bytes": 82063476,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolo26m-fp16",
+      "precision": "fp16",
+      "onnx": "d3ca56f73c3b0d0816adeb772f899894bf360cb9ced3a131f3da60972cd10242",
+      "recipe": 2,
+      "tflite": "4891bf0c3e196c51e992dd19368993817c82ff95fe8baa0172da08cf43fa8014",
+      "bytes": 41304876,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolo26l",
+      "precision": "fp32",
+      "onnx": "60938f3c91e456337439f962d1185bffc5f7ababa902dbaf4686ae86a66952bd",
+      "recipe": 2,
+      "tflite": "53a1d4e16d42db0d778781ca57916af4956335d2c6b3f90b07afa8b8f44961fb",
+      "bytes": 99694284,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolo26l-fp16",
+      "precision": "fp16",
+      "onnx": "c51c81a74f7bd472187e1402043bcd22474616fe735a842d81f0281b552f66ee",
+      "recipe": 2,
+      "tflite": "a125f1d122f9f3b8fbb263bfe4713dfc66f3fe936f30de7eb3a81f2939e05345",
+      "bytes": 50194188,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolo26x",
+      "precision": "fp32",
+      "onnx": "73970a0227222a6e454b7b12f8453bd228183ebc688a62699e7ba57b3e105c42",
+      "recipe": 2,
+      "tflite": "05edc4809e9be2c0d53724345ec96a7efa824ee680227b530c0b87deeb721539",
+      "bytes": 223368396,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "yolo26x-fp16",
+      "precision": "fp16",
+      "onnx": "d49d4160bbe376db0a33903030210cf53e8e0410491f50fb0a7dbb713779ec53",
+      "recipe": 2,
+      "tflite": "53fc2fefd69fadd3c70f3b0ae26ad976cca8b6784c61c2973cbfff10caa6a314",
+      "bytes": 112031244,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "rtdetr-v2-r18vd-fp16",
+      "precision": "fp16",
+      "onnx": "2922e7137689ac648cd99f0aa33b885d681fd981302ac5c77ed9a4ee946eaa36",
+      "recipe": 2,
+      "tflite": "6cec1d1641c066007c0b3ece43bda845e75525c3b6f31339498b638f8e52675f",
+      "bytes": 41817168,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "rtdetr-v2-r18vd-int8",
+      "precision": "int8",
+      "onnx": "fed736d2593cf2ab099f665eeeb6d315d909783eea830f80a807fc1ac1c1b2ec",
+      "recipe": 2,
+      "tflite": "833bb1c097fc5e5bcd226037371328dcc9f16685217f53d3d2b422f453ae58b1",
+      "bytes": 83337696,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "rtdetr-v2-r34vd-fp16",
+      "precision": "fp16",
+      "onnx": "c533da27ba104a5a3795fe5d1635a69df90738e3c17057bb2a2c891473a4e5b9",
+      "recipe": 2,
+      "tflite": "3439725a160c1c90815a8228e6d9be2fe2fdc69c49333e7baa1c07fd26fe0329",
+      "bytes": 64778636,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "rtdetr-v2-r34vd-int8",
+      "precision": "int8",
+      "onnx": "cbc8789a685d8d767e48a8cef90ff1b64a9e8db3a3ebd898a84ed5f73f7be3ca",
+      "recipe": 2,
+      "tflite": "a19d9d87a9297fa85a68bfe03e26e8e8b58506e671d54ca7808686ee75853925",
+      "bytes": 129289316,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "rtdetr-v2-r50vd",
+      "precision": "fp32",
+      "onnx": "d6d5ce9f633189539bc892c70b6a60120a32a9799798811daeb8456f9b9e2c15",
+      "recipe": 2,
+      "tflite": "5507df9343e621f1aaf7366e80bfd175a74c59d1a11017fd0eaa551522d0e1c6",
+      "bytes": 172922060,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "rtdetr-v2-r50vd-int8",
+      "precision": "int8",
+      "onnx": "be2127de397924baf205f968befe28a265598fd52ea3de95a5502617731fe0a3",
+      "recipe": 2,
+      "tflite": "e654f22ef294b2f571bc64322eaf613dfff8664ae2221459a364727fd33d4b37",
+      "bytes": 177021972,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "rtdetr-v2-r101vd-fp16",
+      "precision": "fp16",
+      "onnx": "e6f84a04ae2a092f969ba76e3d2b90affab51466eb5a6308d6f9fe601244d5d5",
+      "recipe": 2,
+      "tflite": "10ad4496d639a935493629ffb02475bfbce445a5b2eb0db7a78f5a82c6eebc40",
+      "bytes": 156070256,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "rtdetr-v2-r101vd-int8",
+      "precision": "int8",
+      "onnx": "3a8a7f15bf8489e60525bbf2851d5564f2d16d06984787db9eb537fca0ae1085",
+      "recipe": 2,
+      "tflite": "b4b67d1d13f73e0b1a4e5318f2c3e9628e20bf8a43ee324e2d5c62b301b77b86",
+      "bytes": 312445696,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "dfine-n",
+      "precision": "fp32",
+      "onnx": "0f684f409618ee8a822410e754a29caa817d1aa16283ce89cad936d0a48e2f35",
+      "recipe": 2,
+      "tflite": "1739991d16187fc6500041bf3cb20299686d1765666891e7e248e52b14f4eb4c",
+      "bytes": 15564232,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "dfine-n-fp16",
+      "precision": "fp16",
+      "onnx": "aa29236bf734b7e8d29d9d64e6753dc9eca31a384e1eded49af831a53f147aa2",
+      "recipe": 2,
+      "tflite": "a05037e37911a194a6fe5796b3ef398bf9b5618bd8fbed8f13cfc4079c082dcf",
+      "bytes": 8457076,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "dfine-s-fp16",
+      "precision": "fp16",
+      "onnx": "08d9b1e4287f1068777ace892eef354b231c9f8f3a905d9ecf3ef8443a5aa6c0",
+      "recipe": 2,
+      "tflite": "8f34ddaf54683300b79498c611f64e65047deb83d05fa0df1e875650cb51616c",
+      "bytes": 22098952,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "dfine-s-int8",
+      "precision": "int8",
+      "onnx": "e8fa9fc8215e42a29a135eabd44a40b8c2a7f2e369425fd4ab3cb0a5436ee8a1",
+      "recipe": 2,
+      "tflite": "9bb6e1f9ab7fda049fb49f3980c8ed2fb44bee07bd0ca7c74213d09166805a89",
+      "bytes": 43991492,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "dfine-m-fp16",
+      "precision": "fp16",
+      "onnx": "08c25c304cb76cde53ca2a84b4e9ba7f1aed306b0bb597ace6cf3825b97fe6ab",
+      "recipe": 2,
+      "tflite": "5de3fccbe74d9642a65588922af79cb758591b0931edf5fb0664a8514ecbefed",
+      "bytes": 41065632,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "dfine-m-int8",
+      "precision": "int8",
+      "onnx": "46831f1684c382b23d5024bc2981eb49c403f4edc19f7f049be66cba8b200157",
+      "recipe": 2,
+      "tflite": "518ceb57f0cfa3e75fb8e6049580f6b1f0551e88fe3243069e98cf51e0485d33",
+      "bytes": 82022096,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "dfine-l-fp16",
+      "precision": "fp16",
+      "onnx": "732b43762dac6b1767675c3898db834813a6f0e820a500adb2d16958b9498e27",
+      "recipe": 2,
+      "tflite": "5b65899efe60f1cb9c39f88331889c46d40c6739c24eb423ef2c9e5c2e9e835d",
+      "bytes": 65248908,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "dfine-l-int8",
+      "precision": "int8",
+      "onnx": "798a1f951279bb36b484547e90f0d89d3d8817e4cd83c6d477d812706fbc7bd7",
+      "recipe": 2,
+      "tflite": "ed0ef7952c72fb8b8d048e2825c0a35a9413c52845cc0364cfef21e10e2888b1",
+      "bytes": 130451340,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "dfine-x-fp16",
+      "precision": "fp16",
+      "onnx": "a0d904a9081d0856b2f6230607ebd3fe056cd144c9af6e6d7f0c43bb9777e4d0",
+      "recipe": 2,
+      "tflite": "7c03a0263679ccebe1557bfaef199ecd3290278656533e31b188c5db713dde95",
+      "bytes": 128121948,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "dfine-x-int8",
+      "precision": "int8",
+      "onnx": "1cdf7422974cba9035c9b8405b80d8db2eb5534e34566a77d5c4b90e5963b2cb",
+      "recipe": 2,
+      "tflite": "00a72ca794a34d1846be3b009fc4415222ea84affebcec15e7c1e69671b6f34c",
+      "bytes": 256701096,
+      "status": "ort",
+      "reason": "Failed to modify graph with delegate"
+    },
+    {
+      "id": "rfdetr-nano-fp16",
+      "precision": "fp16",
+      "onnx": "6f1d349e72a484c86d419347ea1ebdc8d52da9bfa4edfe9df4d7e42bf97ad1aa",
+      "recipe": 2,
+      "status": "conversion_failed",
+      "reason": "NotImplementedError: Resize(cubic) strict lowering requires static input C/H/W for flatbuffer_direct"
+    },
+    {
+      "id": "rfdetr-nano-int8",
+      "precision": "int8",
+      "onnx": "b7ac65b911fdb07b2f3f17b4a4e3bfada76e202f8b9c536b91159945c9fea7e1",
+      "recipe": 2,
+      "status": "conversion_failed",
+      "reason": "NotImplementedError: Resize(cubic) strict lowering requires static input C/H/W for flatbuffer_direct"
+    },
+    {
+      "id": "rfdetr-small-fp16",
+      "precision": "fp16",
+      "onnx": "8b930e08b1c6bc1b2c8558492fc8ad52061d3c202d6736ac42732ddab3a3cfaf",
+      "recipe": 2,
+      "status": "conversion_failed",
+      "reason": "NotImplementedError: Resize(cubic) strict lowering requires static input C/H/W for flatbuffer_direct"
+    },
+    {
+      "id": "rfdetr-small-int8",
+      "precision": "int8",
+      "onnx": "28b2ef4ccba4654e064027c6416cc53ac4ba5989c593bd2cbf3313f17c434ea4",
+      "recipe": 2,
+      "status": "conversion_failed",
+      "reason": "NotImplementedError: Resize(cubic) strict lowering requires static input C/H/W for flatbuffer_direct"
+    },
+    {
+      "id": "rfdetr-medium-fp16",
+      "precision": "fp16",
+      "onnx": "75abae809e487fad5f2ae5016756f79a72133009a30c484b20e5498a00cdd974",
+      "recipe": 2,
+      "status": "conversion_failed",
+      "reason": "NotImplementedError: Resize(cubic) strict lowering requires static input C/H/W for flatbuffer_direct"
+    },
+    {
+      "id": "rfdetr-medium-int8",
+      "precision": "int8",
+      "onnx": "7df405b4b6759e2ec9ac682dc391c3dbd990c07926012b70f0dd1d27c3c7c6c9",
+      "recipe": 2,
+      "status": "conversion_failed",
+      "reason": "NotImplementedError: Resize(cubic) strict lowering requires static input C/H/W for flatbuffer_direct"
+    },
+    {
+      "id": "rfdetr-large-fp16",
+      "precision": "fp16",
+      "onnx": "4715679a11257e663f74e019cbf9e6f59600749b3bbdb82c43a770c25cec5cb2",
+      "recipe": 2,
+      "status": "conversion_failed",
+      "reason": "NotImplementedError: Resize(cubic) strict lowering requires static output H/W for flatbuffer_direct"
+    },
+    {
+      "id": "rfdetr-large-int8",
+      "precision": "int8",
+      "onnx": "a12e5a9f8cd92e7b5c0e078430d1bad5ba745b9a9eeb997fb4c92d4d8e43fba6",
+      "recipe": 2,
+      "status": "conversion_failed",
+      "reason": "NotImplementedError: Resize(cubic) strict lowering requires static output H/W for flatbuffer_direct"
+    }
+  ]
+}

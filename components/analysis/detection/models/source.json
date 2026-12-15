@@ -1,0 +1,8 @@
+{
+  "name": "NanoDet-Plus 416 INT8",
+  "revision": "5bfd47077350a726ad440dd7bd1e1e35e8ebcfb2",
+  "source": "https://huggingface.co/opencv/object_detection_nanodet/resolve/5bfd47077350a726ad440dd7bd1e1e35e8ebcfb2/object_detection_nanodet_2022nov_int8.onnx",
+  "bytes": 1031424,
+  "digest": "8dd32b85f2d273e9047f1d6b59e0b2fd008b1076338107bb547ac28942cdf90b",
+  "license": "Apache-2.0"
+}

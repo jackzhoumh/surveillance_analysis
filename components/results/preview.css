@@ -1,0 +1,166 @@
+:root {
+  color-scheme: light dark;
+  font:
+    14px/1.55 system-ui,
+    sans-serif;
+  --line: #7b94964d;
+}
+body {
+  margin: clamp(12px, 2vw, 36px);
+  overflow-wrap: anywhere;
+}
+h1 {
+  margin: 0;
+  font-size: 1.65rem;
+}
+p {
+  margin: 0.4em 0;
+}
+#state {
+  font-weight: 650;
+  color: light-dark(#09665c, #79dacb);
+}
+section {
+  margin-top: 18px;
+  overflow: auto;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+table {
+  width: 100%;
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+  border-collapse: collapse;
+}
+th {
+  background: #147b7820;
+  white-space: nowrap;
+}
+td,
+th {
+  padding: 10px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--line);
+}
+td {
+  min-width: 8em;
+}
+td:first-child,
+td:nth-child(5) {
+  min-width: auto;
+  white-space: nowrap;
+}
+td:nth-child(3),
+td:last-child {
+  min-width: 11em;
+}
+tr:last-child td {
+  border: 0;
+}
+span,
+b,
+img {
+  display: block;
+}
+button,
+summary {
+  font: inherit;
+  cursor: pointer;
+  color: inherit;
+}
+summary {
+  font-weight: 600;
+  text-decoration: underline;
+}
+button:has(img) {
+  border: none;
+  padding: 0;
+  cursor: zoom-in;
+}
+td img {
+  width: 120px;
+  height: auto;
+  border-radius: 4px;
+}
+pre {
+  white-space: pre-wrap;
+  max-height: 50vh;
+  overflow: auto;
+  background: #81999915;
+  padding: 10px;
+}
+td pre {
+  max-width: 34em;
+  min-width: 18em;
+}
+dialog {
+  border: 0;
+  border-radius: 10px;
+}
+dialog::backdrop {
+  background: #000a;
+}
+dialog img {
+  width: min(78vw, 900px);
+  max-height: 75vh;
+  object-fit: contain;
+  margin-top: 10px;
+}
+@media (max-width: 800px) {
+  table,
+  tbody,
+  tr,
+  td {
+    display: block;
+  }
+  thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+  td {
+    padding: 4px 12px;
+    border: 0;
+  }
+  td::before {
+    content: attr(data-label);
+    display: block;
+    opacity: 0.72;
+    font-size: 0.85em;
+  }
+  td:first-child {
+    background: #147b7820;
+  }
+  td:first-child::before {
+    display: inline;
+    margin-right: 8px;
+  }
+  td:last-child {
+    padding-bottom: 16px;
+  }
+  td pre {
+    min-width: 0;
+  }
+}
+@media print {
+  :root {
+    color-scheme: light;
+    font-size: 9pt;
+  }
+  section {
+    overflow: visible;
+  }
+  tr {
+    break-inside: avoid;
+  }
+  td,
+  th {
+    min-width: 0 !important;
+    padding: 2px;
+    white-space: normal;
+  }
+  td img {
+    width: 72px;
+  }
+}

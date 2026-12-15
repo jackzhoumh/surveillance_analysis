@@ -1,0 +1,62 @@
+{
+  "abseil_cpp": {
+    "version": "20260817.0",
+    "url": "https://codeload.github.com/abseil/abseil-cpp/tar.gz/refs/tags/20260817.0",
+    "sha256": "f7e05179df39c45434cad433f5783840bb3788ef322976f9138bc6b72b3a107d"
+  },
+  "date": {
+    "version": "v3.0.6",
+    "url": "https://codeload.github.com/HowardHinnant/date/tar.gz/refs/tags/v3.0.6",
+    "sha256": "19f393877190e346ecbded5df4bbbb9bbfcc5aa57008becafeaacf5ea32d210b"
+  },
+  "eigen3": {
+    "version": "5.0.1",
+    "url": "https://codeload.github.com/eigen-mirror/eigen/tar.gz/refs/tags/5.0.1",
+    "sha256": "e9c326dc8c05cd1e044c71f30f1b2e34a6161a3b6ecf445d56b53ff1669e3dec"
+  },
+  "flatbuffers": {
+    "version": "v25.12.19-2026-02-06-03fffb2",
+    "url": "https://codeload.github.com/google/flatbuffers/tar.gz/refs/tags/v25.12.19-2026-02-06-03fffb2",
+    "sha256": "ccbce58684691de1e7d51f5e87786266b37d06ab66e9dfe2d0ec106fe50aace0"
+  },
+  "gsl": {
+    "version": "v5.0.1",
+    "url": "https://codeload.github.com/microsoft/GSL/tar.gz/refs/tags/v5.0.1",
+    "sha256": "733a87a7eea56db075ee060735ba7616a27c1c55955f264d5473bf9e83294ad0"
+  },
+  "mp11": {
+    "version": "boost-1.92.0",
+    "url": "https://codeload.github.com/boostorg/mp11/tar.gz/refs/tags/boost-1.92.0",
+    "sha256": "a5754dc5ff9e7ff34119983889530e3ab8d8fb43ce2b4fea9c18673044df45d9"
+  },
+  "nlohmann_json": {
+    "version": "v3.12.0",
+    "url": "https://codeload.github.com/nlohmann/json/tar.gz/refs/tags/v3.12.0",
+    "sha256": "4b92eb0c06d10683f7447ce9406cb97cd4b453be18d7279320f7b2f025c10187"
+  },
+  "onnx": {
+    "version": "v1.23.2",
+    "url": "https://codeload.github.com/onnx/onnx/tar.gz/refs/tags/v1.23.2",
+    "sha256": "2f23784e27d210a23b059a847c305e305034fb4a842fface3ff37283f85a2b40"
+  },
+  "protobuf": {
+    "version": "v36.2",
+    "url": "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protobuf-36.2.tar.gz",
+    "sha256": "3d9642a662d10e68ebae5e53f14dcce5105684212d5078f8e0d47d1ab3ae6b64"
+  },
+  "re2": {
+    "version": "2026-12-08",
+    "url": "https://codeload.github.com/google/re2/tar.gz/refs/tags/2026-12-08",
+    "sha256": "d1f900f69d85bf46f5c3245b447d19f1830cc0d965bc8a5554545489d5244e0e"
+  },
+  "safeint": {
+    "version": "3.0.28a",
+    "url": "https://codeload.github.com/dcleblanc/SafeInt/tar.gz/refs/tags/3.0.28a",
+    "sha256": "9e652d065a3cef80623287d5dc61edcf6a95ddab38a9dfeb34f155261fc9cef7"
+  },
+  "protoc": {
+    "version": "v36.2",
+    "url": "https://github.com/protocolbuffers/protobuf/releases/download/v36.2/protoc-36.2-linux-x86_64.zip",
+    "sha256": "121f6c7afe1d4d0e3ea6aab9432038599250134cbf4474cb1167d2c7decd4278"
+  }
+}

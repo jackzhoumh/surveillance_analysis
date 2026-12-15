@@ -1,0 +1,2 @@
+# Local file reads and packet traces
+*.io-trace.jsonl

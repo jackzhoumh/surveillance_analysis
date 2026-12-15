@@ -1,0 +1,15 @@
+{
+  "version": "5.1.0",
+  "recipe": "python3 build/opencv.py",
+  "toolchain": "buildtools/emscripten.json",
+  "artifacts": {
+    "components/analysis/motion/native/opencv.mjs": {
+      "bytes": 28923,
+      "sha256": "bae825089b864f0526de2064f73d0be4dfb0782b6063b82a57e241c263a1279d"
+    },
+    "components/analysis/motion/native/opencv.wasm": {
+      "bytes": 4341557,
+      "sha256": "e2ed2f7141ba389c99d8b03f15fdf651d38cfdea18b36634fe72c37ca1f08bbc"
+    }
+  }
+}

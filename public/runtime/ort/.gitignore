@@ -1,0 +1,5 @@
+# 本地构建 ORT WASM 运行时的调试符号与临时产物
+*.debug.wasm
+*.symbols.tmp
+*.wasm.map
+*.tmp

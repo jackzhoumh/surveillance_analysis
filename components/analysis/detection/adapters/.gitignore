@@ -1,0 +1,3 @@
+# 模型后处理调试边界框转储
+*.boxes-dump.json
+*.tmp

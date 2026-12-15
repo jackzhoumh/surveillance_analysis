@@ -1,0 +1,24 @@
+{
+  "version": "1.18.1",
+  "url": "https://github.com/scipy/scipy/tree/v1.18.1",
+  "license": "BSD-3-Clause",
+  "algorithms": [
+    "theilslopes",
+    "find_peaks"
+  ],
+  "licenseSha256": "221e59f5e910fd7f94e44f0dac77436a11338c285c6346232e4a850a50da0e94",
+  "sources": {
+    "peaks": {
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/signal/_peak_finding.py",
+      "sha256": "7d654ee88d3dd7becced3cfd614ef84f838ff71320d412727116552ebd112163"
+    },
+    "prominence": {
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/signal/_peak_finding_utils.pyx",
+      "sha256": "f3c4ac8645220e4918f61f0e8e2a8b21e210cba8e0bee6cd20455e0a12560beb"
+    },
+    "theil": {
+      "url": "https://raw.githubusercontent.com/scipy/scipy/v1.18.1/scipy/stats/_correlation.py",
+      "sha256": "aa1c03cdd329d7d200f7a842476c5fd6d4e213946acbf1cc2856321df6abe9f2"
+    }
+  }
+}

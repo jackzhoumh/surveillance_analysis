@@ -1,0 +1,5 @@
+# 工作台布局诊断、国际化转储与临时截图
+*.layout-dump.json
+*.i18n-dump.json
+*.tmp.css
+*.screenshot.png

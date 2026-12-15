@@ -1,0 +1,8 @@
+# 目录与依赖准备工具临时下载产物
+*.part
+*.tmp
+*.download
+*.original
+.tmp-*/
+__pycache__/
+*.py[cod]
