@@ -1,0 +1,22 @@
+# ONNX Runtime 本地解包源码、CMake/Ninja 构建树与编译中间产物
+/src/
+/source-tmp/
+/distfiles/
+/build/
+/out/
+*.o
+*.a
+*.d
+*.bc
+*.wasm
+*.wasm.map
+*.tar.*
+*.tmp
+*.part
+
+# 保护锁定清单、原生依赖声明与许可证
+!/source.json
+!/build.json
+!/native.json
+!/LICENSE
+!/licenses/

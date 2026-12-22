@@ -1,0 +1,7 @@
+# 离线帮助临时生成索引与草稿
+*.tmp.json
+*.draft.json
+
+# 保护正式离线帮助语言包
+!/zh-CN.json
+!/en-US.json

@@ -1,0 +1,45 @@
+# 全局依赖与虚拟环境
+/node_modules/
+/.npm-cache/
+/.venv/
+/.venv-*/
+
+# 本机环境变量与可提交的配置样例
+/.env
+/.env.*
+!/.env.example
+
+# 统一编译、打包、发布与回归验证产物
+/out/
+/dist/
+/artifacts/
+/output/
+/.playwright-cli/
+/.release-*.tmp
+/.release-*.prior
+
+# 编辑器、本机 Agent 状态、编译缓存与操作系统元数据
+/.vscode/
+/.idea/
+/.agents/
+/.codex/
+/.aws/
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# 全局 Python 字节码兜底
+__pycache__/
+*.py[cod]
+
+# 显式保留仓库根目录单文件首页入口与工程规范
+!/index.html
+!/AGENTS.md
+!/docs/AGENTS.md
+!/docs/VALIDATION.md
+
+# Keep captured host code out of Git, including local browser-test inputs.
+/build/fixtures/feishu-shell.json*

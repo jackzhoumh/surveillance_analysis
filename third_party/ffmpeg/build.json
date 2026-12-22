@@ -1,0 +1,15 @@
+{
+  "version": "9.1",
+  "recipe": "python3 build/codecs.py",
+  "toolchain": "buildtools/emscripten.json",
+  "artifacts": {
+    "media/decoders/native/codec.mjs": {
+      "bytes": 14978,
+      "sha256": "b91093badca0ec88c32aade4f7bc5d7c14a44eae9bb270bb35ab2bcf57c4f6dd"
+    },
+    "media/decoders/native/codec.wasm": {
+      "bytes": 3386032,
+      "sha256": "3e3b609cab8b9296840beb0cc1ca70c41cc59fe70e4b537470993e797beaa6d7"
+    }
+  }
+}

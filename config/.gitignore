@@ -1,0 +1,6 @@
+# 开发者本地覆盖配置与本机口令环境变量
+.env*
+*.local.json
+*.secret.json
+*.bak
+/auth-credentials.json

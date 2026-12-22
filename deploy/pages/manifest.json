@@ -1,0 +1,13 @@
+{
+  "format": 1,
+  "demuxer": "ffmpeg",
+  "sourceSha256": "aaf996a95d8d0351c63deecd6a12c7bbf97efdba2f5cfbb951f804e3d61df935",
+  "checks": [
+    "full",
+    "feishu",
+    "kdocs"
+  ],
+  "bytes": 22425489,
+  "htmlSha256": "2971bbbeacf2c7b00620f376c0865c69ae7511ba655a79d8dea427415147d6d3",
+  "htmlSha512": "63a7dea74b546e533c52f8ccf621d78c954a970c4270bf2256ae20c22a643f26258309b99e054b94a7b917761ae07d05eae92c2de7cef6f27c4f9c27e3df1cfc"
+}

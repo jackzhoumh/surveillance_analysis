@@ -1,0 +1,3 @@
+# Local ROI diagnostics
+*.motion-mask.bin
+*.roi-debug.json

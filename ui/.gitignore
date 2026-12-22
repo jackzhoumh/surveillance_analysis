@@ -1,0 +1,5 @@
+# 通用 UI 无障碍快照、色板与临时样式预览
+*.a11y-snapshot.json
+*.palette-preview.html
+*.chart-debug.svg
+*.tmp.css

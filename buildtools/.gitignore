@@ -1,0 +1,9 @@
+# 工具链本地暂存、压缩包与安装锁
+.toolchain-tmp/
+/seeds/
+.install.lock
+*.tmp
+*.tar.*
+*.zip
+__pycache__/
+*.py[cod]

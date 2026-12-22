@@ -1,0 +1,104 @@
+[
+  {
+    "id": "nanodet",
+    "onnx": "4b82da9944b88577175ee23a459dce2e26e6e4be573def65b1055dc2d9720186",
+    "filename": "nanodet.tflite",
+    "digest": "2a0b3d6b6f82989e1ae2863659ab0d244d7529135a86216dae60be5ac931dcf9",
+    "bytes": 3833672,
+    "license": "Apache-2.0",
+    "revision": "5bfd47077350a726ad440dd7bd1e1e35e8ebcfb2",
+    "recipe": 2,
+    "source": "https://raw.githubusercontent.com/jackzhoumh/surveillance_analysis/main/components/analysis/detection/models/nanodet.tflite"
+  },
+  {
+    "id": "yolox-s",
+    "onnx": "c5c2d13e59ae883e6af3b45daea64af4833a4951c92d116ec270d9ddbe998063",
+    "filename": "yolox-s.tflite",
+    "digest": "fd3063f9df09be65216fe225ee4d4ed14040461b86d95bf31b67e0b37b72f80d",
+    "bytes": 35884976,
+    "license": "Apache-2.0",
+    "revision": "78c368f74ce73ee28fc7a1be418a598c71b58b52",
+    "recipe": 2,
+    "source": "https://raw.githubusercontent.com/jackzhoumh/surveillance_analysis/main/components/analysis/detection/models/yolox-s.tflite"
+  },
+  {
+    "id": "yolo11n",
+    "onnx": "40e2f56bf626fab2d4851148f7516c6e36f852c8a42d77fd2439c4505d8f04e7",
+    "filename": "yolo11n.tflite",
+    "digest": "e163622a2da4269b17e40792a4325e869c9254f59dacb0aa1dd73dafc126d300",
+    "bytes": 10749052,
+    "license": "AGPL-3.0",
+    "revision": "6a09aa9c4b5e98370b84cacc97e79b2a9a7ae5cb",
+    "recipe": 4
+  },
+  {
+    "id": "yolo11n-fp16",
+    "onnx": "9b04e8c5b4fa138bb7776cc471c92443b8474ae7410c45e07e67c40de8603c3a",
+    "filename": "yolo11n-fp16.tflite",
+    "digest": "f5f8781b9a57772e886e8c46673a102499780220c8a20952c8eb42e283d649a7",
+    "bytes": 5547304,
+    "license": "AGPL-3.0",
+    "revision": "6a09aa9c4b5e98370b84cacc97e79b2a9a7ae5cb",
+    "recipe": 6
+  },
+  {
+    "id": "yolo11s",
+    "onnx": "0dd27fa741bce2dbc0d26d0dbfb5ae7dcb851d3dbcd91298eba1cef9464d4f1b",
+    "filename": "yolo11s.tflite",
+    "digest": "4d0733f306b04d8ef9e9fe363aa5282e361387e4b43d9d95f6aecc1b7abee1fe",
+    "bytes": 38059100,
+    "license": "AGPL-3.0",
+    "revision": "6a09aa9c4b5e98370b84cacc97e79b2a9a7ae5cb",
+    "recipe": 4
+  },
+  {
+    "id": "yolo11s-fp16",
+    "onnx": "a49fb3b95e09cf62e19bb258c5b06b3fcc908715c3ecdf8362870201b2cb2239",
+    "filename": "yolo11s-fp16.tflite",
+    "digest": "8174e6fe95689c0ea261602ef007bf89d7dd8a58e8c75eaa1a1edca8bc86cc7f",
+    "bytes": 19216648,
+    "license": "AGPL-3.0",
+    "revision": "6a09aa9c4b5e98370b84cacc97e79b2a9a7ae5cb",
+    "recipe": 6
+  },
+  {
+    "id": "yolo11m",
+    "onnx": "c290b7bb8e59579c8746218d98245c773a95af2e7b69a481c4acf89509f7dda7",
+    "filename": "yolo11m.tflite",
+    "digest": "ca7b53894ad1a35b34a183e8ab636f22f87446129248248fce9bf8743e26e4c2",
+    "bytes": 80670600,
+    "license": "AGPL-3.0",
+    "revision": "6a09aa9c4b5e98370b84cacc97e79b2a9a7ae5cb",
+    "recipe": 4
+  },
+  {
+    "id": "yolo11m-fp16",
+    "onnx": "ae8e177273aa54cfa38db2a2e7ef2177d820777fbdf44522d029c4b4d14fbd90",
+    "filename": "yolo11m-fp16.tflite",
+    "digest": "8b418b16e4b392796225c17b012ef4dbdef9194765622d11a54c06621ae4f1b9",
+    "bytes": 40552272,
+    "license": "AGPL-3.0",
+    "revision": "6a09aa9c4b5e98370b84cacc97e79b2a9a7ae5cb",
+    "recipe": 6
+  },
+  {
+    "id": "yolo12n",
+    "onnx": "af2c9c3953e617d5d0b488fcc141c3ddfb5521352b0f21b7cbb316306be4340c",
+    "filename": "yolo12n.tflite",
+    "digest": "b7a2feb6862af317a0473d03484c79b5711add96bf5502780b153f10487fdee1",
+    "bytes": 10663132,
+    "license": "AGPL-3.0",
+    "revision": "9ec1309d1f6ba6ff090c98d0ba6a286f175db1d8",
+    "recipe": 4
+  },
+  {
+    "id": "yolo12n-fp16",
+    "onnx": "3bc75c051b3aac5c80796c4ae651aba8fa49a0fecf0e11cdad38a0bd676f2209",
+    "filename": "yolo12n-fp16.tflite",
+    "digest": "d06bab6bb5d90a37bbce6212bf7eb501d9a0feccaf0d1dc8aaf4fd0cfe84f3bd",
+    "bytes": 5528756,
+    "license": "AGPL-3.0",
+    "revision": "9ec1309d1f6ba6ff090c98d0ba6a286f175db1d8",
+    "recipe": 6
+  }
+]

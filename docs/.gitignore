@@ -1,0 +1,14 @@
+# 文档本地预览导出与未发布验证草稿
+*.validation-draft.tmp
+*.tmp.html
+*.preview.pdf
+*.draft.md
+
+# 保护工程开发规范、架构、构建、安全、选型与验收文档
+!/AGENTS.md
+!/ARCHITECTURE.md
+!/BUILD.md
+!/PROTECTION.md
+!/SELECTION.md
+!/VALIDATION.md
+!/features/

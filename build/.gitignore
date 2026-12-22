@@ -1,0 +1,13 @@
+# 模块编译暂存目录、打包元数据与压缩中间产物
+.build-*/
+.staging-*/
+*.metafile.json
+*.dom-map.debug.json
+*.bundle.tmp.*
+*.xz.tmp
+*.tmp
+__pycache__/
+*.py[cod]
+
+# 保护独立发布启动壳模板
+!/shell.html

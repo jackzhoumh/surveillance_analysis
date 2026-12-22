@@ -1,0 +1,8 @@
+# Pages 本地预演与临时发布产物
+*.tmp
+*.staging.json
+index.html
+pages/
+
+# 保护正式发布清单
+!/manifest.json

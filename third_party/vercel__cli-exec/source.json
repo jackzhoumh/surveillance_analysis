@@ -1,0 +1,7 @@
+{
+  "name": "@vercel/cli-exec",
+  "version": "2.0.3",
+  "license": "Apache-2.0",
+  "url": "https://registry.npmjs.org/@vercel/cli-exec/-/cli-exec-2.0.3.tgz",
+  "integrity": "sha512-f/+6FjpGtKIOig5KMHDFnTQvXiSbH0xoTBPURBOmfGIzCzlmvZ4TOR8XRIXqSRobEvvEkKSU4qg/lx8ILauv8g=="
+}

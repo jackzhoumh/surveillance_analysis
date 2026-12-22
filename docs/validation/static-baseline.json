@@ -1,0 +1,15 @@
+{
+  "browser": "149.0.7827.55",
+  "first_frame_ms": 268.6,
+  "indexed_ms": 2560.6,
+  "seek_stats": {
+    "median_ms": 62.0,
+    "p95_ms": 146.5
+  },
+  "full_analysis_s": 410.46,
+  "interval_s": 0.5,
+  "minimum_s": 1.0,
+  "concurrency": 2,
+  "rss_peak_sampled_mib": 2410.3,
+  "description": "上一版多文件静态发布的匿名参照，默认模型为普通版 NanoDet，测量仅供同条件复核。"
+}

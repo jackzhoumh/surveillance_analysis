@@ -1,0 +1,7 @@
+{
+  "name": "@playwright/test",
+  "version": "1.66.1",
+  "license": "Apache-2.0",
+  "url": "https://registry.npmjs.org/@playwright/test/-/test-1.66.1.tgz",
+  "integrity": "sha512-JDVkFvGJAOGyod8pCw6ts/Xz/IWaL0zo9VFLMRwZhrHocq2jEohmLJo1urZBTISHj2OGodaJX9y+O5Jpi85TgA=="
+}

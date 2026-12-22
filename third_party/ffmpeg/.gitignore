@@ -1,0 +1,22 @@
+# FFmpeg 本地解包源码、编译目录与链接中间产物
+/src/
+/source-tmp/
+/distfiles/
+/build/
+/out/
+*.o
+*.a
+*.d
+*.bc
+*.wasm
+*.wasm.map
+*.tar.*
+*.tmp
+*.part
+
+# 保护锁定清单与许可证
+!/source.json
+!/build.json
+!/LICENSE
+
+!/ffmpeg-9.1.tar.xz

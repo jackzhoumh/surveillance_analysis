@@ -1,0 +1,7 @@
+{
+  "name": "@vercel/cli-config",
+  "version": "0.6.2",
+  "license": "Apache-2.0",
+  "url": "https://registry.npmjs.org/@vercel/cli-config/-/cli-config-0.6.2.tgz",
+  "integrity": "sha512-sP+ufZMu6n6b+ygKRqx7FVmx1LUOV6nJa/fLOwsSALLZrPOQNHMwKGcXEOQzmtQmc0YloNGKCwI2Ak8Ipl5uWA=="
+}

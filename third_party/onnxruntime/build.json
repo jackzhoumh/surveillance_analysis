@@ -1,0 +1,37 @@
+{
+  "version": "1.32.0",
+  "recipe": "python3 build/inference.py && python3 build/inference.py --cpu && python3 build/inference.py --threads && node build/ort-web.mjs --native",
+  "toolchain": "buildtools/emscripten.json",
+  "artifacts": {
+    "public/runtime/ort/ort.js": {
+      "bytes": 361520,
+      "sha256": "d8cd0e34ab0f8ca1d49ba9dde2953e95566524d8fcf76d1a5e336649837f877b"
+    },
+    "public/runtime/ort/gpu-factory.js": {
+      "bytes": 61928,
+      "sha256": "9b6db1594a3ff692c83513aba55f25ddd84d50fa91e88fd7dadb920747013045"
+    },
+    "public/runtime/ort/gpu.wasm": {
+      "bytes": 32625633,
+      "sha256": "64e481833044599066c55f7581bcf0186cf3a136c3b99f691f8db1ac4b6979c2"
+    },
+    "public/runtime/ort/cpu-factory.js": {
+      "bytes": 44243,
+      "sha256": "c0d8de9236a44e84558d65973e99ec4fd7cada4f4ebd906a9e33644ed34a07b3"
+    },
+    "public/runtime/ort/cpu.wasm": {
+      "bytes": 22502921,
+      "sha256": "92d9226373f616e482072df87303f53ab60709894edecbf29ca892cdc6ee0eef"
+    },
+    "public/runtime/ort/threads.mjs": {
+      "bytes": 52620,
+      "sha256": "296956448751c41a5c51cfed49518211457e5214f7abee1826ec2ccb009d3413"
+    },
+    "public/runtime/ort/threads.wasm": {
+      "bytes": 21729181,
+      "sha256": "f46c77eeaee5ee7c2979185efd091ea1890cc88202ebf4b199bbc6783648d8b8"
+    }
+  },
+  "native_inputs": "native.json",
+  "webgpu": "ORT WebGPU JS execution provider; reproducible packed dequantization correction in build/ort-quantization.mjs"
+}

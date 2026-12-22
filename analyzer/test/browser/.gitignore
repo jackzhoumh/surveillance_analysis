@@ -1,0 +1,11 @@
+# 浏览器验收临时截图、录屏、HAR 与 Playwright 追踪产物
+*.png
+*.webm
+*.har
+*.trace.zip
+*.tmp.*
+__pycache__/
+*.py[cod]
+
+# 保护基准测试页
+!/timeline.html

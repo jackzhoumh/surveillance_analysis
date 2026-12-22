@@ -1,0 +1,20 @@
+{
+  "version": "5.1.0",
+  "references": [
+    {
+      "source": "https://raw.githubusercontent.com/opencv/opencv/5.1.0/modules/imgproc/src/clahe.cpp",
+      "sha256": "380ef3b5bd53a04cd0738e0e5d3506ef5e3a4c614a5ca778f1e6490ef73fb436",
+      "implementation": "components/analysis/motion/clahe.wgsl"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/opencv/opencv/5.1.0/modules/video/src/bgfg_gaussmix2.cpp",
+      "sha256": "5f08b1d0666bec36dc1674cce6f8e1669477a1fcd78be1a7891ccfaba6e08207",
+      "implementation": "components/analysis/motion/mog2.wgsl"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/opencv/opencv/5.1.0/modules/video/src/optflowgf.cpp",
+      "sha256": "5d53d2f5cbb49e31db7de51c364bb956c7088384164240285c0e1be894e8c98f",
+      "implementation": "components/analysis/motion/farneback.wgsl"
+    }
+  ]
+}
